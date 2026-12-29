@@ -18,5 +18,5 @@ Di ponsel, geser ke kiri atau kanan.
 ## Kredit
 
 - Materi: Devi Saidulloh, S.Pd. dan Aziza Nurul Haq, S.Pd.
-- Gaya visual mengacu pada "Daisy Days" dari [frontend-slides](https://github.com/zarazhangrui/frontend-slides) (MIT). Ilustrasi dan animasi dibuat khusus untuk slide ini.
-- Huruf: Fredoka dan Nunito (SIL Open Font License).
+- Gaya visual mengacu pada "Blue Professional" dari [frontend-slides](https://github.com/zarazhangrui/frontend-slides) (MIT). Ilustrasi dan animasi dibuat khusus untuk slide ini.
+- Huruf: Space Grotesk dan Inter (SIL Open Font License).
